@@ -12,6 +12,34 @@ body {
   background: white;
   border-bottom: 1px solid #ddd;
   box-shadow: 0 0 8px rgba(0,0,0,.1);
+  display: flex;
+  justify-content:space-between;
+  padding: 8px;
+}
+
+.header-one {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  gap: 16px;
+}
+
+.header-one ul {
+  display: flex;
+  padding: 0px;
+  margin: 0px;
+  gap: 16px
+}
+
+.header-two {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px;
+  gap: 16px;
 }
 
 .profile-image {
