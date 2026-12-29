@@ -1,5 +1,7 @@
 body {
   font-family: 'Courier New', Courier, monospace;
+  padding: 10px;
+  text-align: center;
 }
 
 img {
@@ -10,7 +12,24 @@ img {
 .title {
   font-size: 36px;
   font-weight: 900;
+  display: flex;
+  justify-content: center;
 }
+
+.image-section {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  margin-top: 32px;
+  align-items: center;
+  gap: 52px;
+}
+
+.image-section .information {
+  max-width: 200px;
+}
+
+
 
 /* do not edit this footer */
 .footer {
