@@ -23,3 +23,27 @@ a {
   /* this removes the line under the links */
   text-decoration: none;
 }
+
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+ul {
+  display: flex;
+  flex-direction: row;
+  padding: 0px;
+  margin: 0px;
+  gap: 8px;
+}
+
+.left-links {
+  margin-left: 20px;
+}
+
+.right-links {
+  margin-right: 20px;
+}
